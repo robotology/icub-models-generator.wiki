@@ -61,7 +61,7 @@ In the below examples, the simplified shape between the foot mesh and the ground
       <pose frame=''>0 0 0 0 -0 0</pose>
       <inertial>
         <pose frame=''>0.033667 -0.005374 -0.001164 -1.5708 -0 -1.5708</pose>
-        <mass>0.382968</mass>
+        <mass>0.381968</mass>
         <inertia>
           <ixx>0.00121242</ixx>
           <ixy>-3.69533e-07</ixy>
@@ -93,7 +93,7 @@ In the below examples, the simplified shape between the foot mesh and the ground
     <link name='l_sole'>
       <pose frame=''>0 0 0 0 0 0</pose>
       <inertial>
-        <pose frame=''>0 0 0 0 0 0</pose>
+        <pose frame=''>0.0336668 -0.0053736 -0.001164 -1.5707963267948961 0 -1.5707963267948961</pose>
         <mass>0.001</mass>
         <inertia>
           <ixx>0.00121242</ixx>
@@ -132,7 +132,7 @@ This can be generated from the following URDF model:
   <link name="l_foot">
     <inertial>
       <origin xyz="0.0336668 -0.0053736 -0.001164" rpy="-1.5707963267948961 0 -1.5707963267948961"/>
-      <mass value="0.382968"/>
+      <mass value="0.381968"/>
       <inertia ixx="0.00121242" ixy="-3.69533e-07" ixz="5.79273e-05" iyy="0.00141712" iyz="-7.64972e-06" izz="0.000273846"/>
     </inertial>
     <visual>
@@ -153,7 +153,7 @@ This can be generated from the following URDF model:
   </link>
   <gazebo>
     <link name="l_sole">
-      <pose frame=''>0 0 0 0 0 0</pose>
+      <pose frame=''>0.0336668 -0.0053736 -0.001164 -1.5707963267948961 0 -1.5707963267948961</pose>
       <inertial>
         <pose frame=''>0 0 0 0 0 0</pose>
         <mass>0.001</mass>
