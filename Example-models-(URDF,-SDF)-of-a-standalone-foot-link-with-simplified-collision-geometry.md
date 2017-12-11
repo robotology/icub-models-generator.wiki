@@ -1,3 +1,5 @@
+In the below examples, the simplified shape between the foot mesh and the ground is a 4 point "polyline" with an exagerated height for making it more visible.
+
 ## Collision shape based on multiple collision elements
 ```
 <sdf version='1.6'>
